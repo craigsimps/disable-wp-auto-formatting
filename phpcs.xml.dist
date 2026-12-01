@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<ruleset name="Disable WP Auto Formatting">
+  <file>disable-wp-auto-formatting.php</file>
+  <file>tests</file>
+  <arg name="extensions" value="php"/>
+  <arg value="sp"/>
+  <rule ref="WordPress"/>
+  <rule ref="Squiz.Commenting"><exclude-pattern>tests/*</exclude-pattern></rule>
+  <rule ref="Generic.Commenting"><exclude-pattern>tests/*</exclude-pattern></rule>
+</ruleset>

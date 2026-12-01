@@ -1,0 +1,1 @@
+[{"line":0,"column":0,"type":"WARNING","code":"trademarked_term","message":"The plugin slug includes a restricted term. Your plugin slug - \"disable-wp-auto-formatting\" - contains the restricted term \"wp\" which cannot be used at all in your plugin slug.","docs":""}]
