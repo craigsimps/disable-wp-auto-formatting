@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<phpunit bootstrap="vendor/autoload.php" colors="true" failOnWarning="true">
+  <testsuites>
+    <testsuite name="Plugin"><directory>tests</directory></testsuite>
+  </testsuites>
+</phpunit>

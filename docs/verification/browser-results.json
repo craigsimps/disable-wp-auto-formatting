@@ -1,0 +1,24 @@
+[
+  {
+    "editor": "Classic Editor",
+    "active": false,
+    "plugins": "charmap,colorpicker,hr,lists,media,paste,tabfocus,textcolor,fullscreen,wordpress,wpautoresize,wpeditimage,wpemoji,wpgallery,wplink,wpdialogs,wptextpattern,wpview",
+    "heading": "<h2>Heading</h2><p><br data-mce-bogus=\"1\"></p>",
+    "list": "<ul><li><br></li></ul>"
+  },
+  {
+    "editor": "Classic Editor",
+    "active": true,
+    "plugins": "charmap,colorpicker,hr,lists,media,paste,tabfocus,textcolor,fullscreen,wordpress,wpautoresize,wpeditimage,wpemoji,wpgallery,wplink,wpdialogs,wpview",
+    "heading": "<p>## Heading</p><p><br data-mce-bogus=\"1\"></p>",
+    "list": "<p>*&nbsp;</p>"
+  },
+  {
+    "editor": "block editor",
+    "active": true,
+    "block": {
+      "name": "core/heading",
+      "level": 2
+    }
+  }
+]
